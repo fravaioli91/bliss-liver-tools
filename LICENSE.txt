@@ -1,0 +1,28 @@
+BLISS Liver Tools - Research Use License (draft v1.0)
+2026
+Developed by Federico Ravaioli
+Bologna Liver Science Study Group (BLISS)
+Contact: f.ravaioli@unibo.it
+
+1. Scope
+This license applies only to original BLISS Liver Tools software and documentation for which the issuing rights holder has authority to grant permission. Third-party models, code, publications, data, trademarks and logos are excluded and remain subject to their respective rights and terms.
+
+2. Permitted use
+Subject to these terms, the rights holder grants a non-exclusive, royalty-free permission to use and locally copy the covered material for non-commercial scientific research, independent validation and academic education only. Copyright notices, attribution and this license must be retained.
+
+3. Restrictions
+No clinical decision-making, diagnosis, screening, treatment selection or patient management use is authorized. Commercial use, public redistribution, and distribution of modified versions require prior written permission from the applicable rights holder, except as otherwise permitted by applicable law or the terms of the hosting platform. No trademark or endorsement rights are granted.
+
+4. Research integrity and privacy
+Users are responsible for independently checking formulas, inputs, outputs, applicability and research methods, and for complying with applicable ethics and data protection requirements. Do not enter identifiable patient information. Cite the original scientific sources when reporting results.
+
+5. Third-party materials
+ELM Score and other third-party components are not relicensed by this document. See ELM-original-README.md for the ELM authors' attribution and licensing notice. Obtain applicable permissions before redistribution. Institutional names and logos do not imply endorsement and are not licensed here.
+
+6. Disclaimer
+The software is supplied AS IS, without warranty, express or implied, including accuracy, fitness for a particular purpose and non-infringement. It is a research prototype, not independently clinically validated as an application, and is not represented as an authorized medical device. To the extent permitted by applicable law, the rights holder and contributors are not liable for losses arising from its use. Nothing in these terms excludes liability that cannot lawfully be excluded.
+
+7. Contact
+For permissions, attribution queries or scientific collaboration: f.ravaioli@unibo.it.
+
+Draft for approval by the applicable rights holder(s) before publication.
